@@ -1,0 +1,53 @@
+﻿{
+    "timestamp":  "2026-12-27 15.46.31",
+    "checks":  [
+                   {
+                       "detail":  "1.147.0",
+                       "status":  "VERIFIED",
+                       "full":  "1.147.0\r\n8a14f0cc1b08d531eb83255ea3764ae22aa932b5\r\nx64",
+                       "tool":  "VS Code IDE"
+                   },
+                   {
+                       "detail":  "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0",
+                       "status":  "VERIFIED",
+                       "full":  "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0\r\nCopyright (C) 2016 Free Software Foundation, Inc.\r\nThis is free software; see the source for copying conditions.  There is NO\r\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+                       "tool":  "GCC C Compiler"
+                   },
+                   {
+                       "detail":  "g++.exe (MinGW.org GCC-6.3.0-1) 6.3.0",
+                       "status":  "VERIFIED",
+                       "full":  "g++.exe (MinGW.org GCC-6.3.0-1) 6.3.0\r\nCopyright (C) 2016 Free Software Foundation, Inc.\r\nThis is free software; see the source for copying conditions.  There is NO\r\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+                       "tool":  "G++ C++ Compiler"
+                   },
+                   {
+                       "detail":  "v25.8.0",
+                       "status":  "VERIFIED",
+                       "full":  "v25.8.0",
+                       "tool":  "Node.js Runtime"
+                   },
+                   {
+                       "detail":  "git version 2.53.0.windows.1",
+                       "status":  "VERIFIED",
+                       "full":  "git version 2.53.0.windows.1",
+                       "tool":  "Git CLI"
+                   },
+                   {
+                       "detail":  "surendhar-sura",
+                       "status":  "VERIFIED",
+                       "full":  "surendhar-sura",
+                       "tool":  "Git User Identity"
+                   },
+                   {
+                       "detail":  "Installed at C:\\Program Files\\CodeBlocks\\codeblocks.exe",
+                       "status":  "VERIFIED",
+                       "full":  "C:\\Program Files\\CodeBlocks\\codeblocks.exe",
+                       "tool":  "Code::Blocks IDE"
+                   },
+                   {
+                       "detail":  "Not configured on PATH; MinGW C11/C++ \u0026 Node.js verified",
+                       "status":  "NOT_ON_PATH",
+                       "full":  "Not on PATH",
+                       "tool":  "Java JDK (Optional)"
+                   }
+               ]
+}

@@ -1,0 +1,48 @@
+{
+  "student_name": "SURENDHAR S",
+  "register_number": "7376251CS437",
+  "department": "Computer Science and Engineering (CSE)",
+  "year": "II Year",
+  "domain": "Domain 2 - Software Development & Cloud Technologies",
+  "challenge_name": "Amazon HackOn",
+  "catalogue_reference": "Challenge #39: HackOn With Amazon (Organizer: Amazon)",
+  "mandatory_week_1_task": "Create GitHub repository and record baseline results",
+  "verified_timestamp": "2026-12-27 15:46:33 IST",
+  "personal_mcq_assessment": {
+    "status": "PENDING STUDENT ACTION",
+    "total_questions": 12,
+    "bank_validation": "PASSED (12/12 questions validated)",
+    "score": null,
+    "categories": {
+      "Programming Knowledge": 6,
+      "Logical Reasoning": 6
+    }
+  },
+  "toolchain_baseline": {
+    "vscode": "1.147.0",
+    "codeblocks": "Installed at C:\\Program Files\\CodeBlocks\\codeblocks.exe",
+    "gcc": "6.3.0 (MinGW.org GCC-6.3.0-1)",
+    "g++": "6.3.0 (MinGW.org GCC-6.3.0-1)",
+    "nodejs": "v25.8.0",
+    "git": "2.53.0.windows.1 (user.name=surendhar-sura)",
+    "java_jdk": "Not configured on PATH (optional)"
+  },
+  "practical_coding_baseline": {
+    "compiler_flags": "-Wall -Wextra -std=c11",
+    "day3_datatypes_io": "1/1 PASS",
+    "day4_five_exercises": "18/18 cases PASS (total 19/19 C11 suite cases PASS)",
+    "exercises_covered": [
+      "ex01_leap_year_validator.c",
+      "ex02_grade_evaluator.c",
+      "ex03_factorial_calculator.c",
+      "ex04_fibonacci_series.c",
+      "ex05_prime_and_digit_sum.c"
+    ]
+  },
+  "github_repository": {
+    "suggested_name": "BIT-Open-Hiring-Domain-2-Amazon-HackOn",
+    "local_git_initialized": true,
+    "remote_published": false,
+    "url_status": "PENDING STUDENT ACTION"
+  }
+}

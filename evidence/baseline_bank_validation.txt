@@ -1,0 +1,1 @@
+﻿Bank validation PASSED: 12 questions -> {"Programming Knowledge":6,"Logical Reasoning":6}

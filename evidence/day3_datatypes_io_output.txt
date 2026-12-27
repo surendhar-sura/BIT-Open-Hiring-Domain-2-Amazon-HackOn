@@ -1,0 +1,8 @@
+﻿=== DAY 3 (C11): DATA TYPES, SIZEOF & FORMATTED I/O ===
+Student Name        : SURENDHAR S
+Exercises Solved    : 5 (sizeof int = 4 bytes)
+Hours Practiced     : 4.25 (sizeof double = 8 bytes)
+Char/Long Sizes     : sizeof(char)=1, sizeof(long long)=8
+Git Ready Flag      : true
+Integer Division 5/2: 2
+Cast Float Pct      : 100.00%

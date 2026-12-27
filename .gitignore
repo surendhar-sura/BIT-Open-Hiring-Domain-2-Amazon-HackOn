@@ -1,0 +1,6 @@
+source_code/bin/
+*.exe
+*.o
+.vscode/
+*.tmp
+amazon_personal_attempt.json

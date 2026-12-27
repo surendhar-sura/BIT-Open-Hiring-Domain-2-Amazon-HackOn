@@ -1,0 +1,141 @@
+﻿{
+    "timestamp":  "2026-12-27 15.46.39",
+    "total_cases":  19,
+    "cases":  [
+                  {
+                      "args":  "--demo",
+                      "passed":  true,
+                      "stdout":  "=== DAY 3 (C11): DATA TYPES, SIZEOF \u0026 FORMATTED I/O ===\r\nStudent Name        : SURENDHAR S\r\nExercises Solved    : 5 (sizeof int = 4 bytes)\r\nHours Practiced     : 4.25 (sizeof double = 8 bytes)\r\nChar/Long Sizes     : sizeof(char)=1, sizeof(long long)=8\r\nGit Ready Flag      : true\r\nInteger Division 5/2: 2\r\nCast Float Pct      : 100.00%",
+                      "exe":  "day3_datatypes_io.exe",
+                      "exit_code":  0
+                  },
+                  {
+                      "args":  "2024",
+                      "passed":  true,
+                      "stdout":  "2024 is Leap Year",
+                      "exe":  "ex01_leap_year_validator.exe",
+                      "exit_code":  0
+                  },
+                  {
+                      "args":  "1900",
+                      "passed":  true,
+                      "stdout":  "1900 is Not a Leap Year",
+                      "exe":  "ex01_leap_year_validator.exe",
+                      "exit_code":  0
+                  },
+                  {
+                      "args":  "2000",
+                      "passed":  true,
+                      "stdout":  "2000 is Leap Year",
+                      "exe":  "ex01_leap_year_validator.exe",
+                      "exit_code":  0
+                  },
+                  {
+                      "args":  "-4",
+                      "passed":  true,
+                      "stdout":  "Validation Error: Year must be positive (got -4).",
+                      "exe":  "ex01_leap_year_validator.exe",
+                      "exit_code":  1
+                  },
+                  {
+                      "args":  "94",
+                      "passed":  true,
+                      "stdout":  "Score 94 -\u003e O (Outstanding) - PASS",
+                      "exe":  "ex02_grade_evaluator.exe",
+                      "exit_code":  0
+                  },
+                  {
+                      "args":  "75",
+                      "passed":  true,
+                      "stdout":  "Score 75 -\u003e A (Very Good) - PASS",
+                      "exe":  "ex02_grade_evaluator.exe",
+                      "exit_code":  0
+                  },
+                  {
+                      "args":  "42",
+                      "passed":  true,
+                      "stdout":  "Score 42 -\u003e U (Needs Improvement) - FAIL",
+                      "exe":  "ex02_grade_evaluator.exe",
+                      "exit_code":  0
+                  },
+                  {
+                      "args":  "105",
+                      "passed":  true,
+                      "stdout":  "Validation Error: Score must be between 0 and 100 (got 105).",
+                      "exe":  "ex02_grade_evaluator.exe",
+                      "exit_code":  1
+                  },
+                  {
+                      "args":  "0",
+                      "passed":  true,
+                      "stdout":  "0! = 1",
+                      "exe":  "ex03_factorial_calculator.exe",
+                      "exit_code":  0
+                  },
+                  {
+                      "args":  "5",
+                      "passed":  true,
+                      "stdout":  "5! = 120",
+                      "exe":  "ex03_factorial_calculator.exe",
+                      "exit_code":  0
+                  },
+                  {
+                      "args":  "12",
+                      "passed":  true,
+                      "stdout":  "12! = 479001600",
+                      "exe":  "ex03_factorial_calculator.exe",
+                      "exit_code":  0
+                  },
+                  {
+                      "args":  "25",
+                      "passed":  true,
+                      "stdout":  "Validation Error: N must be in range 0..20 for 64-bit unsigned int (got 25).",
+                      "exe":  "ex03_factorial_calculator.exe",
+                      "exit_code":  1
+                  },
+                  {
+                      "args":  "1",
+                      "passed":  true,
+                      "stdout":  "Fibonacci(1): 0",
+                      "exe":  "ex04_fibonacci_series.exe",
+                      "exit_code":  0
+                  },
+                  {
+                      "args":  "8",
+                      "passed":  true,
+                      "stdout":  "Fibonacci(8): 0 1 1 2 3 5 8 13",
+                      "exe":  "ex04_fibonacci_series.exe",
+                      "exit_code":  0
+                  },
+                  {
+                      "args":  "0",
+                      "passed":  true,
+                      "stdout":  "Validation Error: Terms must be between 1 and 45 (got 0).",
+                      "exe":  "ex04_fibonacci_series.exe",
+                      "exit_code":  1
+                  },
+                  {
+                      "args":  "29",
+                      "passed":  true,
+                      "stdout":  "N=29 | Prime=YES | DigitSum=11",
+                      "exe":  "ex05_prime_and_digit_sum.exe",
+                      "exit_code":  0
+                  },
+                  {
+                      "args":  "1",
+                      "passed":  true,
+                      "stdout":  "N=1 | Prime=NO | DigitSum=1",
+                      "exe":  "ex05_prime_and_digit_sum.exe",
+                      "exit_code":  0
+                  },
+                  {
+                      "args":  "997",
+                      "passed":  true,
+                      "stdout":  "N=997 | Prime=YES | DigitSum=25",
+                      "exe":  "ex05_prime_and_digit_sum.exe",
+                      "exit_code":  0
+                  }
+              ],
+    "passed_cases":  19,
+    "compiler":  "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0"
+}

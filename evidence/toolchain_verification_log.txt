@@ -1,0 +1,11 @@
+﻿=== DOMAIN 2 (AMAZON HACKON) - DAY 2 TOOLCHAIN AUDIT ===
+Timestamp : 2026-12-27 15.46.31
+---------------------------------------------------------
+[VERIFIED   ] VS Code IDE: 1.147.0
+[VERIFIED   ] GCC C Compiler: gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0
+[VERIFIED   ] G++ C++ Compiler: g++.exe (MinGW.org GCC-6.3.0-1) 6.3.0
+[VERIFIED   ] Node.js Runtime: v25.8.0
+[VERIFIED   ] Git CLI: git version 2.53.0.windows.1
+[VERIFIED   ] Git User Identity: surendhar-sura
+[VERIFIED   ] Code::Blocks IDE: Installed at C:\Program Files\CodeBlocks\codeblocks.exe
+[NOT_ON_PATH] Java JDK (Optional): Not configured on PATH; MinGW C11/C++ & Node.js verified

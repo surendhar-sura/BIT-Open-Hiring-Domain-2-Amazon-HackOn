@@ -1,0 +1,31 @@
+﻿=== DOMAIN 2 (AMAZON HACKON) - C11 COMPILATION & TEST EXECUTION ===
+Compiler: gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0 | Timestamp: 2026-12-27 15.46.33
+------------------------------------------------------------------------
+[COMPILED] day3_datatypes_io.c -> bin\day3_datatypes_io.exe (0 errors)
+[COMPILED] ex01_leap_year_validator.c -> bin\ex01_leap_year_validator.exe (0 errors)
+[COMPILED] ex02_grade_evaluator.c -> bin\ex02_grade_evaluator.exe (0 errors)
+[COMPILED] ex03_factorial_calculator.c -> bin\ex03_factorial_calculator.exe (0 errors)
+[COMPILED] ex04_fibonacci_series.c -> bin\ex04_fibonacci_series.exe (0 errors)
+[COMPILED] ex05_prime_and_digit_sum.c -> bin\ex05_prime_and_digit_sum.exe (0 errors)
+------------------------------------------------------------------------
+[PASS] day3_datatypes_io.exe --demo -> === DAY 3 (C11): DATA TYPES, SIZEOF & FORMATTED I/O ===
+[PASS] ex01_leap_year_validator.exe 2024 -> 2024 is Leap Year
+[PASS] ex01_leap_year_validator.exe 1900 -> 1900 is Not a Leap Year
+[PASS] ex01_leap_year_validator.exe 2000 -> 2000 is Leap Year
+[PASS] ex01_leap_year_validator.exe -4 -> Validation Error: Year must be positive (got -4).
+[PASS] ex02_grade_evaluator.exe 94 -> Score 94 -> O (Outstanding) - PASS
+[PASS] ex02_grade_evaluator.exe 75 -> Score 75 -> A (Very Good) - PASS
+[PASS] ex02_grade_evaluator.exe 42 -> Score 42 -> U (Needs Improvement) - FAIL
+[PASS] ex02_grade_evaluator.exe 105 -> Validation Error: Score must be between 0 and 100 (got 105).
+[PASS] ex03_factorial_calculator.exe 0 -> 0! = 1
+[PASS] ex03_factorial_calculator.exe 5 -> 5! = 120
+[PASS] ex03_factorial_calculator.exe 12 -> 12! = 479001600
+[PASS] ex03_factorial_calculator.exe 25 -> Validation Error: N must be in range 0..20 for 64-bit unsigned int (got 25).
+[PASS] ex04_fibonacci_series.exe 1 -> Fibonacci(1): 0
+[PASS] ex04_fibonacci_series.exe 8 -> Fibonacci(8): 0 1 1 2 3 5 8 13
+[PASS] ex04_fibonacci_series.exe 0 -> Validation Error: Terms must be between 1 and 45 (got 0).
+[PASS] ex05_prime_and_digit_sum.exe 29 -> N=29 | Prime=YES | DigitSum=11
+[PASS] ex05_prime_and_digit_sum.exe 1 -> N=1 | Prime=NO | DigitSum=1
+[PASS] ex05_prime_and_digit_sum.exe 997 -> N=997 | Prime=YES | DigitSum=25
+------------------------------------------------------------------------
+SUMMARY: 19/19 compiled C11 test cases PASSED
