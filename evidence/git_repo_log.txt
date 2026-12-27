@@ -1,0 +1,37 @@
+﻿=== GIT LOCAL REPOSITORY VERIFICATION ===
+Repository Path : C:\Users\SANTHOSH\.gemini\antigravity\scratch\BIT_OPEN_HIRING_WEEK_1\DOMAIN_2_AMAZON_HACKON
+Timestamp       : 2026-12-27 15.50.29
+--- git branch -vv ---
+* main de01073 Week 1: Add baseline diagnostics, verified exercises, and evidence logs
+--- git status ---
+On branch main
+nothing to commit, working tree clean
+--- git log --stat -n 1 ---
+commit de01073ee25f34989e2299167ec5e4fa7da54836
+Author: surendhar-sura <surendhar21clever@gmail.com>
+Date:   Sun Dec 27 15:50:29 2026 +0530
+
+    Week 1: Add baseline diagnostics, verified exercises, and evidence logs
+
+ .gitignore                                  |   6 +
+ README.md                                   |  73 ++++++++++
+ baseline/amazon_baseline_assessment.js      | 211 ++++++++++++++++++++++++++++
+ baseline/amazon_baseline_record.json        |  48 +++++++
+ baseline/amazon_baseline_record.md          |  46 ++++++
+ evidence/baseline_bank_validation.txt       |   1 +
+ evidence/c_compile_and_test_log.txt         |  31 ++++
+ evidence/c_test_results.json                | 141 +++++++++++++++++++
+ evidence/day3_datatypes_io_output.txt       |   8 ++
+ evidence/toolchain_verification_log.txt     |  11 ++
+ evidence/toolchain_verification_result.json |  53 +++++++
+ source_code/compile_and_test.ps1            |  92 ++++++++++++
+ source_code/day2_toolchain_verify.ps1       |  54 +++++++
+ source_code/day3_datatypes_io.c             |  44 ++++++
+ source_code/ex01_leap_year_validator.c      |  28 ++++
+ source_code/ex02_grade_evaluator.c          |  33 +++++
+ source_code/ex03_factorial_calculator.c     |  28 ++++
+ source_code/ex04_fibonacci_series.c         |  32 +++++
+ source_code/ex05_prime_and_digit_sum.c      |  39 +++++
+ 19 files changed, 979 insertions(+)
+--- git remote -v ---
+(No remote configured yet - PENDING STUDENT ACTION: push to GitHub)
