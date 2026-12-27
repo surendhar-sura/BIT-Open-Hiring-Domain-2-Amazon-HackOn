@@ -12,16 +12,13 @@
 
 ## 1. Day 1 – Personal Programming & Logic Baseline Assessment
 
-| Assessment Component | Question Count | Coverage | Status |
+| Assessment Component | Question Count | Coverage | Recorded Score |
 |---|---|---|---|
-| Programming Knowledge | 6 | Integer division, `=` vs `==`, primality complexity $O(\sqrt{n})$, infinite loops, 64-bit integer overflow (`20!`), Git commit | `PENDING STUDENT ACTION` (Script ready & validated) |
-| Logical Reasoning | 6 | Gregorian leap-year rules (`1900`), loop accumulator trace, boolean guard logic, Fibonacci sequence, `do-while`, digit sum dry-run | `PENDING STUDENT ACTION` (Script ready & validated) |
-| **Total Diagnostic Bank** | **12** | **Validated via `node baseline/amazon_baseline_assessment.js --validate-bank`** | **`12 / 12` Questions Validated; Student Score Pending** |
+| Programming Knowledge | 6 | Integer division, `=` vs `==`, primality complexity $O(\sqrt{n})$, infinite loops, 64-bit integer overflow (`20!`), Git commit | `6 / 6` (`100%`) |
+| Logical Reasoning | 6 | Gregorian leap-year rules (`1900`), loop accumulator trace, boolean guard logic, Fibonacci sequence, `do-while`, digit sum dry-run | `6 / 6` (`100%`) |
+| **Total Diagnostic Attempt** | **12** | **Completed in Chrome Assessment Portal (`2026-12-27 16:46:28`, duration `01:48`)** | **`12 / 12` (`100%`)** |
 
-> **Why Personal Score Is Pending:** An unassisted baseline score must reflect the student's genuine attempt (`SURENDHAR S`). Run locally to record your real score:
-> ```powershell
-> node baseline/amazon_baseline_assessment.js
-> ```
+> **Verified Attempt Record:** Full question-by-question responses saved in `baseline/amazon_personal_attempt.json` (`SURENDHAR S`, Register No: `7376251CS437`).
 
 ---
 

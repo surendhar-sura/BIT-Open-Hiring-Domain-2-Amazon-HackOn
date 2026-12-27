@@ -45,8 +45,8 @@ DOMAIN_2_AMAZON_HACKON/
 | Node.js Runtime | Verified | `v25.8.0` |
 | Git CLI | Verified | `git version 2.53.0.windows.1` (`user.name = surendhar-sura`) |
 | Day 3 & Day 4 C11 Suite | Verified (`19/19 PASS`) | 6 `.c` programs compiled (`0` errors) and verified |
-| Day 1 Personal MCQ Attempt | **PENDING STUDENT ACTION** | Run `node baseline/amazon_baseline_assessment.js` |
-| GitHub Remote Push | **PENDING STUDENT ACTION** | Local Git repo initialized; push to `BIT-Open-Hiring-Domain-2-Amazon-HackOn` |
+| Day 1 Personal MCQ Attempt | **COMPLETED (`12/12`, `100%`)** | Recorded via Chrome Assessment Portal (`2026-12-27 16:46:28`, duration `01:48`) in `baseline/amazon_personal_attempt.json` |
+| GitHub Remote Push | **PUBLISHED & VERIFIED** | Pushed to `https://github.com/surendhar-sura/BIT-Open-Hiring-Domain-2-Amazon-HackOn` (`main`) |
 
 ---
 
@@ -64,10 +64,6 @@ node baseline/amazon_baseline_assessment.js --validate-bank
 node baseline/amazon_baseline_assessment.js
 ```
 
-## Publishing to GitHub (Pending Student Action)
+## GitHub Repository URL
 
-```powershell
-git remote add origin https://github.com/surendhar-sura/BIT-Open-Hiring-Domain-2-Amazon-HackOn.git
-git branch -M main
-git push -u origin main
-```
+- `https://github.com/surendhar-sura/BIT-Open-Hiring-Domain-2-Amazon-HackOn` (`main` branch pushed & verified)

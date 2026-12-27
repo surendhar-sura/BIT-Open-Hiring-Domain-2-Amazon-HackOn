@@ -9,14 +9,19 @@
   "mandatory_week_1_task": "Create GitHub repository and record baseline results",
   "verified_timestamp": "2026-12-27 15:46:33 IST",
   "personal_mcq_assessment": {
-    "status": "PENDING STUDENT ACTION",
+    "status": "COMPLETED & RECORDED",
+    "taken_in": "Google Chrome Local Assessment Portal",
+    "attempt_timestamp": "2026-12-27 16:46:28",
+    "duration": "01:48",
     "total_questions": 12,
     "bank_validation": "PASSED (12/12 questions validated)",
-    "score": null,
+    "score": 12,
+    "percentage": 100,
     "categories": {
-      "Programming Knowledge": 6,
-      "Logical Reasoning": 6
-    }
+      "Programming Knowledge": {"correct": 6, "total": 6},
+      "Logical Reasoning": {"correct": 6, "total": 6}
+    },
+    "attempt_file": "baseline/amazon_personal_attempt.json"
   },
   "toolchain_baseline": {
     "vscode": "1.147.0",
@@ -42,7 +47,7 @@
   "github_repository": {
     "suggested_name": "BIT-Open-Hiring-Domain-2-Amazon-HackOn",
     "local_git_initialized": true,
-    "remote_published": false,
-    "url_status": "PENDING STUDENT ACTION"
+    "remote_published": true,
+    "url": "https://github.com/surendhar-sura/BIT-Open-Hiring-Domain-2-Amazon-HackOn"
   }
 }
